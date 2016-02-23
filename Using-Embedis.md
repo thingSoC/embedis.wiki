@@ -8,7 +8,7 @@ The Embedis command line interface (CLI) uses familiar SET/GET/DEL commands \n
 for storing, retriving, and deleting key-value pairs in the persistant memory stores. \n
 For example :
 
-    ```
+    ```redis
     set mykey somevalue
     +OK
     get mykey
