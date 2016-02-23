@@ -1,6 +1,6 @@
 ## Future Plans for Embedis
 
-1) [Device Tree](https://en.wikipedia.org/wiki/Device_tree)
+1) [Device Tree](https://en.wikipedia.org/wiki/Device_tree) Support
 
    Embedis was designed to be able to co-exist in the same EEPROM with a [Device Tree](https://en.wikipedia.org/wiki/Device_tree) or [Flattened Device Tree](http://www.devicetree.org/Main_Page),
  the long term plans include support for [Device Tree](https://en.wikipedia.org/wiki/Device_tree) sizing,
