@@ -1,12 +1,6 @@
 Within the [Arduino IDE](https://www.arduino.cc/en/Main/Software) you can explore the Embedis examples under :
 
-> Files -> Examples -> Embedis -> Embedis
-
-**Note Bene :** The default example uses EEPROM only, and will only function  
-on boards with support for internal EEPROM (i.e. Arduino Uno/Leo/Mega/etc.),
-or boards with support for emulated EEPROM, such as the ESP8266.
-There are specific examples for boards with different capabilities, such as the Arduino Due,
-that do NOT include EEPROM internal to the microprocessor.
+> Files -> Examples -> Embedis
 
 ## Using The Embedis Command Line Interface
 
