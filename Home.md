@@ -19,5 +19,5 @@ across a number of different embedded platforms and IDEs.
 
 [Embedis](https://github.com/thingSoC/embedis/) and [thingSoC](http://thingsoc.github.io/) are open source projects from [PatternAgents](http://www.patternagents.com)
 
-[![Image](http://thingsoc.github.io/img/projects/thingSoC/thingSoC_cat.png?raw=true)  
+[![Image](http://thingsoc.github.io/img/projects/thingSoC/thingSoC_model.png?raw=true)  
 *thingSoC*](http://thingsoc.github.io)
