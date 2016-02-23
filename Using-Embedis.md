@@ -18,7 +18,7 @@ For example :
 ```
 
 The different persistent memory stores are called "dictionaries",
-and you can inquiry what dictionary types are available on your system with
+and you can query what dictionary types are available on your system with
 the DICTIONARIES command, for example:
 ```
     DICTIONARIES
@@ -27,4 +27,3 @@ the DICTIONARIES command, for example:
     +FLASH
     +EEPROM
 ```
-
