@@ -86,3 +86,4 @@ Several custom commands are shown in the Embedis examples for the Arduino, inclu
     +OK 
 ```
 
+Embedis is designed to be small, lightweight, efficient, and extensible.
