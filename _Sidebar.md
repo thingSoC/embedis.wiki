@@ -8,4 +8,3 @@
 + [Development Environment](https://github.com/thingSoC/embedis/wiki/Development)
 + [Supported/Tested Boards](https://github.com/thingSoC/embedis/wiki/Boards)
 + [Future Plans](https://github.com/thingSoC/embedis/wiki/Future)
-+ [Schedule](https://github.com/thingSoC/embedis/wiki/Schedule)
