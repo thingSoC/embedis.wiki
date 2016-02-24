@@ -10,4 +10,4 @@ for storing and retrieving data from pins, sensors, interfaces, and other I/O de
 across a number of different embedded platforms and IDEs.
 
 Embedis is a simple, easily extensible framework for adding persistant, nonvolatile storage to your projects.
-It is designed to be be lightweight (using only a few kilobytes of program space), and to efficiently support very small storage devices, such as EEPROM or FRAM data storage only a few kilobytes. Embedis implements a Command Line Interface, similar to a subset of the [Redis](http://redis.io/) data structure server.
+It is designed to be be lightweight (using only a few kilobytes of program space), and to efficiently support very small storage devices, such as EEPROM or FRAM data storage of only a few kilobytes in size. Embedis implements a Command Line Interface, similar to a subset of the [Redis](http://redis.io/) data structure server.
