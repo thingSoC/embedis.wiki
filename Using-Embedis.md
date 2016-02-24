@@ -4,8 +4,8 @@ Within the [Arduino IDE](https://www.arduino.cc/en/Main/Software) you can explor
 
 ## Using The Embedis Command Line Interface
 
-The Embedis command line interface (CLI) uses familiar SET/GET/DEL commands \n
-for storing, retriving, and deleting key-value pairs in the persistant memory stores. \n
+The Embedis command line interface (CLI) uses familiar SET/GET/DEL commands
+for storing, retriving, and deleting key-value pairs in the persistant memory stores.
 For example :
 
 ```
