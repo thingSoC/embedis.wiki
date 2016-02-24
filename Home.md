@@ -9,4 +9,4 @@ such as the Arduino(AVR), Teensy(Cortex-M4), ESP8266, and others.
 [Embedis](https://github.com/thingSoC/embedis/) and [thingSoC](http://thingsoc.github.io/) are open source projects from [PatternAgents](http://www.patternagents.com)
 
 [![Image](http://thingsoc.github.io/img/projects/thingSoC/thingSoC_model.png?raw=true)  
-*thingSoC*](http://thingsoc.github.io)
+*Embedis*](http://thingsoc.github.io)
