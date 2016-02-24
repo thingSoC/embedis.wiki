@@ -1,11 +1,12 @@
 ## Tested Boards
 
-+ [Arduino Uno]()
-+ [Arduino Leonardo]()
-+ [Arduino Mega]() 
-+ [Arduino Due]()
-+ [Mikroe Flip-N-Click]()
-+ [ESP8266 Generic]()
++ [Teensy](https://www.pjrc.com/teensy/)
++ [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
++ [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo)
++ [Arduino Mega](https://www.arduino.cc/en/Main/ArduinoBoardMega2560) 
++ [Arduino Due](https://www.arduino.cc/en/Main/ArduinoBoardDue)
++ [Mikroe Flip-N-Click](http://www.mikroe.com/flip-n-click/)
++ [ESP8266 Generic](https://github.com/esp8266/Arduino)
 
 ## Community Support
 
