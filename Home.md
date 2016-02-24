@@ -1,4 +1,4 @@
-Welcome to the embedis wiki!
+Welcome to the Embedis wiki!
 
 Embedis is an open source library for creating simple embedded dictionary servers.
 Embedis is used for embedding key-value dictionaries into the
