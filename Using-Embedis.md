@@ -76,7 +76,7 @@ Access to hardware resources are accomplished similarly using the READ and WRITE
     +37.542
 ```
 
-Several custom commands are shown in the Embedis examples for the Arduino, including pinMode, DigitalWrite, DigitalRead, and AnalogRead, allowing you to read sensors and toggle I/O pins directly from the Embedis Command Line Interface. For example, to toggle the BUILTIN LED on and OFF on a typical Arduino board:
+Several custom commands are shown in the Embedis examples for the Arduino, including pinMode, DigitalWrite, DigitalRead, and AnalogRead, allowing you to read sensors and toggle I/O pins directly from the Embedis Command Line Interface. For example, to toggle the BUILTIN LED ON and OFF on a typical Arduino board:
 ```
     pinMode 13 OUTPUT 
     +OK 
