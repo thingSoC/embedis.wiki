@@ -14,5 +14,5 @@ This would simplify the auto-configuration and provisioning for [BeagleBone Cape
 ## Community Support
 
 Community support is important to the continued development of [Embedis](https://github.com/thingSoC/embedis/),
-if you find Embedis useful, or would like to see your specific device, board, or product included,
+if you find [Embedis](https://github.com/thingSoC/embedis/) useful, or would like to see your specific device, board, or product included,
 then please contribute though our Paypal link below.
